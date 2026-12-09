@@ -1,0 +1,23 @@
+/* =========================================
+   MOTION & SCROLL REVEAL
+   ========================================= */
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(-12deg); }
+  50% { transform: translateY(-12px) rotate(-9deg); }
+}
+@keyframes orbit-pulse {
+  0%, 100% { opacity: .45; }
+  50% { opacity: .9; }
+}
+@keyframes chip-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -9px; }
+}
+.orbit-core { animation: float 7s ease-in-out infinite; }
+.orbit-a, .orbit-b, .orbit-c { animation: orbit-pulse 6s ease-in-out infinite; }
+.chip-code { animation: chip-float 5s ease-in-out infinite; }
+.chip-braces { animation: chip-float 6s ease-in-out infinite .5s; }
+.chip-binary { animation: chip-float 5.5s ease-in-out infinite 1s; }
+.chip-star { animation: chip-float 6.5s ease-in-out infinite .8s; }
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
