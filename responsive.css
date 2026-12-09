@@ -1,0 +1,66 @@
+/* =========================================
+   RESPONSIVE LAYOUTS
+   ========================================= */
+@media (max-width: 1200px) {
+  .site-header { gap: 16px; }
+  .main-nav { gap: 11px; }
+  .main-nav a { font-size: .65rem; }
+  .header-cta { display: none; }
+  .hero { min-height: 700px; }
+}
+@media (max-width: 900px) {
+  .site-header { min-height: 72px; }
+  .menu-toggle { display: flex; flex-direction: column; gap: 5px; border: 0; background: transparent; padding: 10px; cursor: pointer; }
+  .menu-toggle span { width: 24px; height: 2px; background: var(--text); transition: .2s; }
+  .main-nav { position: absolute; top: 72px; left: 0; right: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: 12px 5vw 20px; background: rgba(5,13,24,.98); border-bottom: 1px solid var(--line); max-height: calc(100vh - 72px); overflow-y: auto; }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 11px 4px; font-size: .82rem; border-bottom: 1px solid rgba(163,190,211,.08); }
+  .hero { grid-template-columns: 1fr .75fr; min-height: 650px; }
+  .hero-art { transform: scale(.8); transform-origin: center; }
+  .skill-grid, .learning-grid { grid-template-columns: repeat(2, 1fr); }
+  .attachment-panel { gap: 30px; padding: 30px; }
+  .project-grid { grid-template-columns: repeat(2, 1fr); }
+  .project-card:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 650px) {
+  html { scroll-padding-top: 78px; }
+  .section-shell { width: min(100% - 38px, var(--max-width)); }
+  .site-header { padding: 0 19px; }
+  .hero { display: block; min-height: auto; padding-top: 78px; padding-bottom: 100px; }
+  .hero .eyebrow { font-size: .56rem; letter-spacing: .06em; }
+  .hero .micro-label { margin-top: 35px; }
+  .hero h1 { font-size: clamp(3.5rem, 17vw, 5.3rem); }
+  .hero h2 { font-size: 1.22rem; }
+  .hero-description { font-size: .87rem; }
+  .hero-art { height: 330px; transform: scale(.72); margin: -5px -45px 0; }
+  .scroll-cue { bottom: 30px; }
+  .section-block { padding-top: 78px; }
+  .section-heading { margin-bottom: 30px; }
+  .section-heading h2 { font-size: clamp(2.45rem, 12vw, 3.5rem); }
+  .education-card { grid-template-columns: 1fr; gap: 15px; padding: 25px; }
+  .education-period { text-align: left; }
+  .skill-grid, .learning-grid, .goal-list, .interest-grid, .capability-grid, .project-grid { grid-template-columns: 1fr; }
+  .skill-card, .learning-card { min-height: auto; }
+  .goal-layout { grid-template-columns: 1fr; gap: 28px; }
+  .goal-intro { padding: 27px; }
+  .goal-list { gap: 22px; }
+  .attachment-panel { grid-template-columns: 1fr; padding: 25px; gap: 32px; }
+  .attachment-main h3 { font-size: 2.5rem; }
+  .interest-wide { grid-row: auto; min-height: 240px; }
+  .interest-card { min-height: 195px; }
+  .capability-card { min-height: 170px; }
+  .project-card:last-child { grid-column: auto; }
+  .project-card p { min-height: auto; }
+  .timeline { margin-left: 5px; padding-left: 26px; }
+  .timeline-dot { left: -33px; }
+  .contact-section { padding-top: 80px; padding-bottom: 65px; }
+  .contact-panel { padding: 30px 24px; }
+  .contact-panel h2 { font-size: 2.8rem; }
+  .contact-panel::after { font-size: 11rem; bottom: -45px; }
+  .site-footer { padding: 25px 0; flex-wrap: wrap; justify-content: flex-start; }
+  .site-footer p { order: 3; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
